@@ -1,0 +1,44 @@
+:root {
+  --ion-color-primary: #10b981; /* Verde Menta Vibrante */
+  --ion-color-primary-rgb: 16, 185, 129;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #059669;
+  --ion-color-primary-tint: #34d399;
+
+  --ion-color-secondary: #3b82f6; /* Azul Moderno */
+  --ion-color-secondary-rgb: 59, 130, 246;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #2563eb;
+  --ion-color-secondary-tint: #60a5fa;
+
+  --ion-color-tertiary: #f59e0b; /* Laranja para destaque */
+  --ion-color-tertiary-rgb: 245, 158, 11;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-contrast-rgb: 0, 0, 0;
+  --ion-color-tertiary-shade: #d97706;
+  --ion-color-tertiary-tint: #fbbf24;
+
+  --ion-color-light: #f3f4f6;
+  --ion-color-light-rgb: 243, 244, 246;
+  --ion-color-light-contrast: #1f2937;
+  --ion-color-light-contrast-rgb: 31, 41, 55;
+  --ion-color-light-shade: #e5e7eb;
+  --ion-color-light-tint: #f9fafb;
+
+  --ion-background-color: #f9fafb; /* Fundo cinza super claro */
+  --ion-item-background: #ffffff;
+}
+
+/* Modo Escuro Automático (Opcional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ion-background-color: #111827;
+    --ion-item-background: #1f2937;
+    --ion-text-color: #f9fafb;
+    --ion-color-light: #374151;
+    --ion-color-light-shade: #4b5563;
+    --ion-color-light-tint: #1f2937;
+  }
+}
